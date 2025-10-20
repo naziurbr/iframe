@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Entry</title>
+  <style>
+    :root {
+      --accent: #1e90ff;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f1f7ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: var(--accent);
+    }
+
+    .container {
+      background: #fff;
+      padding: 25px 35px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      width: 400px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: var(--accent);
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-top: 5px;
+      color: var(--accent);
+    }
+
+    input[type="checkbox"] {
+      margin-right: 5px;
+    }
+
+    button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 10px;
+      background-color: var(--accent);
+      border: none;
+      border-radius: 5px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0a74d3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Product Entry</h2>
+    <form>
+      <label>ID:</label>
+      <input type="text" placeholder="Enter product ID">
+
+      <label>Name:</label>
+      <input type="text" placeholder="Enter product name">
+
+      <label>Type:</label>
+      <select>
+        <option>Food</option>
+        <option>Soap</option>
+        <option>Shampoo</option>
+      </select>
+
+      <label><input type="checkbox"> Imported</label>
+
+      <label>Price:</label>
+      <input type="text" placeholder="Enter price">
+
+      <label>Manufacturer:</label>
+      <textarea rows="3" placeholder="Enter manufacturer details"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>

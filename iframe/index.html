@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Index Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    #container {
+      display: flex;
+      height: 100vh;
+    }
+    #menu {
+      width: 20%;
+      background-color: #1e90ff;
+      color: white;
+      padding: 20px;
+    }
+    #menu a {
+      color: white;
+      display: block;
+      margin-bottom: 15px;
+      text-decoration: none;
+      font-size: 18px;
+    }
+    #menu a:hover {
+      text-decoration: underline;
+    }
+    #content {
+      width: 80%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div id="menu">
+      <h2>Menu</h2>
+      <a href="account.html" target="frame">Account</a>
+      <a href="table.html" target="frame">Table</a>
+    </div>
+    <iframe name="frame" id="content"></iframe>
+  </div>
+</body>
+</html>
